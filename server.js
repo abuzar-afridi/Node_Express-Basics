@@ -67,7 +67,7 @@ app.listen(port, () => { // used to specify port for request/response
 // In "www.google.com/search?q=marvel&s=studio" the things after ? are queries. q is the variable which store query
 app.get("/search", (req, res) => {
     // console.log(req.query);
-    let { q, id} = req.query;
+    let { q, id} = req.query;  
     if(q && id){
         res.send(`<h1>Here are your queries: name: ${q},  id: ${id}</h1>`);
     } else{
