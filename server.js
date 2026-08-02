@@ -41,7 +41,7 @@ app.listen(port, () => { // used to specify port for request/response
 // });
 
 
-// // the "/*splat" path is used when an unknown is requested like "/abuzar" path whihc is didnot exist in over server
+// // the "/*splat" path is used when an unknown is requested like "/abuzar" path which is didnot exist in our server
 // app.get("/*splat", (req, res) => {
 //     res.send("You contacted the unknown path");
 //     res.status(404);
@@ -49,7 +49,7 @@ app.listen(port, () => { // used to specify port for request/response
 //* /////////////////////////////////////
 
 //* /////////////////////////////////////
-// In "/profile/:username/:id", username and id are path parameters wwhich is send through URL to the server
+// In "/profile/:username/:id", username and id are path parameters which is send through URL to the server
 // app.get("/profile/:username/:id", (req, res) => {
 //     console.log(req.params); // params is an object which contain all path parammeter
 //     let { username } = req.params;
